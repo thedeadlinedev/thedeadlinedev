@@ -6,7 +6,7 @@ I'm Rohan Bhagwat, an engineering leader in Pune, and I am building something to
 
 **A personal AI assistant.** In early testing. Today it remembers what you ask it to keep and, once you connect Gmail, finds bills, refunds and renewals. I am building it to take the job, stay on it until it is done, and wait for your yes before any money moves.
 
-**A tool that finds the place for an ad inside a video.** A Rust and Python prototype. It generates the creative and bakes it into the clip. Only 1 of 30 held-out clips met the bar, so it went back for a redesign.
+**ad-band, a tool that finds the place for an ad inside a video.** A Rust and Python prototype. It generates the creative and bakes it into the clip. Only 1 of 30 held-out clips met the bar, so it went back for a redesign.
 
 ## How
 
